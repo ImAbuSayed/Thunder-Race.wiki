@@ -1,0 +1,1 @@
+You can push the game by press "Esc" and Enter Menu section
